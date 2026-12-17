@@ -1,0 +1,26 @@
+.DS_Store
+node_modules
+.env*
+!.env.example
+
+# Hardhat files
+/cache
+/artifacts
+
+# TypeChain files
+/typechain
+/typechain-types
+/types/ethers-contracts
+
+# solidity-coverage files
+/coverage
+/coverage.json
+
+# Records and ledgers of test runs (only the Base mainnet ones, chain id 8453, are published)
+docs/snapshot/*-84532.*
+docs/snapshot/*-31337.*
+deployments/84532.json
+deployments/31337.json
+
+# Airdrop ledgers (operational logs of script 40). The public record is airdrop-transactions-<chainId>.csv.
+docs/snapshot/*.jsonl

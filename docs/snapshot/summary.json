@@ -1,0 +1,26 @@
+{
+  "snapshotBlock": 76397828,
+  "snapshotTimestampUtc": "2026-12-11T20:00:18.000Z",
+  "stakingPausedAtSnapshot": true,
+  "snapshotSupplyWei": "999999951334127019601989066",
+  "snapshotSupply": "999999951.334127019601989066",
+  "recipients": 2082,
+  "airdropTotalWei": "2126241861091772842974980",
+  "airdropTotal": "2126241.86109177284297498",
+  "airdropLiquidPartWei": "1474858165639203778163013",
+  "airdropStakedPartWei": "651383695452569064811967",
+  "excludedTotalWei": "997873709473035246759014086",
+  "excludedByCategoryWei": {
+    "owner": "965200305671762379720073214",
+    "pending": "31400497468121955023872000",
+    "staking-surplus": "972036795824331730998819",
+    "denylist": "300869535811891703076389",
+    "dust": "1514688580993664"
+  },
+  "dustAddresses": 36,
+  "stakingOwedAllWei": "651383695452569064811967",
+  "stakingContractBalanceWei": "1623420491276900795810786",
+  "mintOnBase": "1000000000",
+  "burnedOnEduChain": "48.665872980398010934",
+  "identityHolds": true
+}

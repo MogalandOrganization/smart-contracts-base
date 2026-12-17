@@ -1,0 +1,16 @@
+{
+  "chainId": 8453,
+  "network": "base_mainnet",
+  "token": "0xF6393a4323484AEd0354F514c813D437B17dbc59",
+  "csvSha256": "2ad3dc51592f71c0b4631b87a56dcae7a345988c7bf2ab8174cea33a19e99d20",
+  "recipients": 2082,
+  "paid": 2082,
+  "pending": 0,
+  "eventsReadUpToBlock": 71786425,
+  "unexpected": [],
+  "paymentsOutsideCsv": [],
+  "paidTotalWei": "2126241861091772842974980",
+  "ownerBalanceWei": "997873758138908227157025020",
+  "totalSupplyWei": "1000000000000000000000000000",
+  "generatedAt": "2026-12-17T22:47:42.196Z"
+}

@@ -1,0 +1,44 @@
+{
+    "name": "mogaland-smart-contracts-base",
+    "version": "1.0.0",
+    "type": "module",
+    "main": "index.js",
+    "devDependencies": {
+        "@nomicfoundation/hardhat-ethers": "4.2.2",
+        "@nomicfoundation/hardhat-ethers-chai-matchers": "3.0.13",
+        "@nomicfoundation/hardhat-ignition": "3.1.10",
+        "@nomicfoundation/hardhat-ignition-ethers": "3.1.6",
+        "@nomicfoundation/hardhat-keystore": "3.1.2",
+        "@nomicfoundation/hardhat-mocha": "4.0.1",
+        "@nomicfoundation/hardhat-network-helpers": "3.0.12",
+        "@nomicfoundation/hardhat-toolbox-mocha-ethers": "4.0.0",
+        "@nomicfoundation/hardhat-typechain": "3.1.3",
+        "@nomicfoundation/hardhat-verify": "3.1.5",
+        "@nomicfoundation/ignition-core": "3.1.11",
+        "bignumber.js": "11.1.5",
+        "chai": "6.3.0",
+        "dotenv": "18.0.9",
+        "ethers": "6.17.0",
+        "hardhat": "3.21.0",
+        "mocha": "12.0.3",
+        "solc": "0.8.38"
+    },
+    "dependencies": {
+        "@openzeppelin/contracts": "5.6.1"
+    },
+    "scripts": {
+        "compile": "hardhat compile",
+        "test": "hardhat test mocha --network default"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/TradeliteOrganization/mogaland-smart-contracts-base"
+    },
+    "author": "Maximilian Weber @cinetekdev",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/TradeliteOrganization/mogaland-smart-contracts-base/issues"
+    },
+    "homepage": "https://github.com/TradeliteOrganization/mogaland-smart-contracts-base/blob/main/README.md",
+    "description": ""
+}

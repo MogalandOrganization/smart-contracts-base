@@ -1,0 +1,15 @@
+{
+  "chainId": 8453,
+  "network": "base_mainnet",
+  "contract": "MogaToken",
+  "address": "0xF6393a4323484AEd0354F514c813D437B17dbc59",
+  "owner": "0xDA0335BD2619ab6498993979d1428B33698Aa0AC",
+  "capWholeTokens": 1000000000,
+  "constructorArguments": [
+    "0xDA0335BD2619ab6498993979d1428B33698Aa0AC",
+    1000000000
+  ],
+  "transactionHash": "0x737a83a21914d7f0669fe2b15b2316bc1e170d8a073b4990dc0376ebdcc783e7",
+  "blockNumber": 71755632,
+  "deployedAt": "2026-12-17T21:05:02.211Z"
+}
